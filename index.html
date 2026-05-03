@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusDev — Home</title>
+  <link rel="stylesheet" href="frontend/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    .home-hero {
+      min-height: calc(100vh - 64px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .home-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 90% 60% at 50% 0%, rgba(124,58,237,.3), transparent 70%);
+      pointer-events: none;
+    }
+    .home-hero h1 {
+      font-family: var(--font-head);
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 800;
+      letter-spacing: -.04em;
+      line-height: 1.05;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .home-hero h1 em {
+      font-style: normal;
+      background: linear-gradient(135deg, #7c3aed, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .home-hero p {
+      max-width: 560px;
+      color: var(--text-muted);
+      font-size: 1.15rem;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 36px;
+      background: var(--accent);
+      color: #fff;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1rem;
+      border-radius: 50px;
+      transition: all .25s;
+      position: relative;
+    }
+    .hero-cta:hover {
+      background: #6d28d9;
+      box-shadow: 0 12px 40px rgba(124,58,237,.45);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Nexus<span>Dev</span></a>
+      <div class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="frontend/pages/services.html">Services</a></li>
+        <li><a href="frontend/pages/services.html" class="btn-nav">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="home-hero">
+    <h1>We Build<br/>Digital <em>Products</em></h1>
+    <p>From AI-powered apps to beautiful websites — we help businesses grow with technology that works.</p>
+    <a href="frontend/pages/services.html" class="hero-cta">
+      Explore Our Services →
+    </a>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand">Nexus<span>Dev</span></p>
+      <p class="footer-copy">&copy; 2026 NexusDev. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
