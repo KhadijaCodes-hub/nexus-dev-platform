@@ -1,7 +1,5 @@
 # NexusDev Platform
 
-![NexusDev](https://img.shields.io/badge/Status-Active-brightgreen) ![License](https://img.shields.io/badge/License-MIT-blue)
-
 A modern, full-stack web platform for NexusDev — a digital agency that builds AI-powered applications, beautiful websites, and robust software solutions. 
 
 ## 🚀 Features
@@ -36,7 +34,7 @@ nexus-dev/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/nexus-dev.git
+   git clone https://github.com/KhadijaCodes-hub/nexus-dev.git
    cd nexus-dev
    ```
 
@@ -66,11 +64,3 @@ nexus-dev/
      npx serve .
      ```
    - Open `http://localhost:3000` in your browser.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/your-username/nexus-dev/issues).
-
-## 📄 License
-
-This project is licensed under the MIT License.
